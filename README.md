@@ -1,7 +1,9 @@
 # SoundCloud (desktop)
 
+**Polski** | [English](README.en.md)
+
 Lekka, nieoficjalna nakładka desktopowa na soundcloud.com w Rust (GTK + WebKitGTK).
-Blokuje reklamy, trackery i baner cookies – mniej JS-a, mniej RAM-u. Ciasteczka zapisywane trwale, więc logowanie zostaje.
+Blokuje reklamy, trackery i baner cookies - mniej JS-a, mniej RAM-u. Ciasteczka zapisywane trwale, więc logowanie zostaje.
 
 ## Zrzuty ekranu
 
